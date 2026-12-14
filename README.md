@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Javad
 
-<!--
-**javadzareei/javadzareei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, well-tested open-source tools for honest research and for working with AI agents.
 
-Here are some ideas to get you started:
+**Honest backtesting**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [overfit-audit](https://github.com/javadzareei/overfit-audit): how much of your best backtest is luck? Deflated Sharpe, PBO, Reality Check, SPA, look-ahead checks.
+- [vintagelog](https://github.com/javadzareei/vintagelog): point-in-time store for external data, so a backtest never sees a value before it was published.
+- [rawseal](https://github.com/javadzareei/rawseal): crash-safe, verifiable archive for raw event streams.
+
+**Working with AI agents**
+
+- [review-ledger](https://github.com/javadzareei/review-ledger): two LLMs review your code and one checks the other; you read only the disagreements and open questions.
+- [coordledger](https://github.com/javadzareei/coordledger): a fail-closed "may I run this?" gate for agents sharing one machine.
+
+**Reproducibility and backups**
+
+- [reprojob](https://github.com/javadzareei/reprojob): run a job, get a manifest that proves what ran; optional Kaggle offload.
+- [drive2git](https://github.com/javadzareei/drive2git): back up Google AI Studio chats to GitHub.
+
+All MIT licensed. Issues and pull requests welcome; each repository has good first issues.
