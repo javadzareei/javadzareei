@@ -10,6 +10,10 @@ The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/f
 - **Try a visual:** [plot the backtest-overfitting diagnostics](https://github.com/javadzareei/overfit-audit/blob/main/docs/pbo.md#plot-the-rank-logits) using the synthetic example.
 - **Check the maths:** [work through one tied-rank example](https://github.com/javadzareei/overfit-audit/issues/7).
 
+**Try a data integrity check with rawseal**
+
+[Can you spot the quiet day?](https://github.com/javadzareei/rawseal/discussions/39) Run a synthetic sensor demo or choose one small docs or Python task. A comment about what worked is useful even if you don't open a pull request.
+
 **Honest backtesting**
 
 - [overfit-audit](https://github.com/javadzareei/overfit-audit): how much of your best backtest is luck? Deflated Sharpe, PBO, Reality Check, SPA, look-ahead checks.
