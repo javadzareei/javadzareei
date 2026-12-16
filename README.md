@@ -7,7 +7,7 @@ I build small, well-tested open-source tools for honest research and for working
 The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/freqtrade.md#run-the-offline-demo) turns four synthetic parameter trials into a Markdown report. No Freqtrade install, keys, or market data.
 
 - **Try it:** [tell me where you got stuck](https://github.com/javadzareei/overfit-audit/issues/10). No pull request needed.
-- **Review a visual:** [see the backtest-overfitting plot PR](https://github.com/javadzareei/overfit-audit/pull/64) already in progress.
+- **Try a visual:** [plot the backtest-overfitting diagnostics](https://github.com/javadzareei/overfit-audit/blob/main/docs/pbo.md#plot-the-rank-logits) using the synthetic example.
 - **Check the maths:** [work through one tied-rank example](https://github.com/javadzareei/overfit-audit/issues/7).
 
 **Honest backtesting**
