@@ -72,3 +72,5 @@ The table below uses closing references in open PR descriptions; it does not inf
 | [reprojob #21](https://github.com/javadzareei/reprojob/pull/21) | `e8dad6b` | [CI](https://github.com/javadzareei/reprojob/actions/runs/49813703806): in_progress; [Commit hygiene](https://github.com/javadzareei/reprojob/actions/runs/49813703792): success |
 
 For drive2git #4, Commit hygiene rejected a Copilot co-author trailer in the original contributor commit. This is a commit-message policy failure, not a functional test failure. No contributor commit was rewritten.
+
+**Batch results, 2026-12-16:** Functional CI passed on all five exact revisions above. Commit hygiene also passed on overfit-audit #64, review-ledger #28, coordledger #20, and reprojob #21. For drive2git #4, the [commit hygiene job](https://github.com/javadzareei/drive2git/actions/runs/49290134377/job/153587378279) failed on the co-author trailer in `748f9b42`; functional CI passed. No PR was merged by this follow-up.
