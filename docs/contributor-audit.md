@@ -90,3 +90,5 @@ For drive2git #4, Commit hygiene rejected a Copilot co-author trailer in the ori
 - Measure substantive non-maintainer feedback, starter-issue claims, and first PRs, not impressions or stars alone. This is an outreach action, not evidence that someone has joined yet.
 
 **Early outreach checkpoint, 2026-12-16:** The pinned rawseal discussion and starter issues #8/#19 had no comments at the early check. This is not enough time to assess uptake. Identified a focused follow-up in the existing public DEV conversation: tell the reader who asked for thin-day detection that 0.2.0 is available, with the per-stream limitation and a link to the runnable demo. No DEV reply was posted at this checkpoint.
+
+**DEV follow-up, 2026-12-16:** Published [one reply](https://dev.to/javadzareei/comment/3pkn0) as javadzareei in the existing conversation with the reader who requested thin-day detection. Verified the reply was public and nested in the existing thread. It links rawseal 0.2.0 and the synthetic demo, and explains that the per-stream check complements rather than replaces a per-contract expiry check. No other post or message was sent.
