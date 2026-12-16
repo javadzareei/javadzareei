@@ -82,3 +82,9 @@ For drive2git #4, Commit hygiene rejected a Copilot co-author trailer in the ori
 - Held [coordledger #20](https://github.com/javadzareei/coordledger/pull/20) despite green CI. Executed the PR's matcher and date validator with an otherwise valid generated ID and confirmed that a date-like token in the slug can be mistaken for the date field. [Reproduction and regression recommendation](https://github.com/javadzareei/coordledger/pull/20#issuecomment-7778297834) are recorded in the PR.
 - Left [drive2git #4](https://github.com/javadzareei/drive2git/pull/4) open. [PR note](https://github.com/javadzareei/drive2git/pull/4#issuecomment-7778298158) distinguishes passing functional CI from rejected commit metadata. No contributor branch was rewritten.
 - No new release, external promotion, or workflow setting change.
+
+### Contributor outreach, 2026-12-16
+
+- Published [Try rawseal: can you spot the quiet day?](https://github.com/javadzareei/rawseal/discussions/39) in rawseal's own GitHub Announcements and verified it was pinned there. It links to the runnable demo, invites feedback without a PR, and offers [one docs task](https://github.com/javadzareei/rawseal/issues/8) and [one small Python test task](https://github.com/javadzareei/rawseal/issues/19). Both were open, unassigned, and had no comments immediately before the post. The demo compares per-stream daily counts, not individual keys.
+- Featured the discussion in the public profile alongside the Freqtrade demo. Checked topics on all seven tool repositories and left the existing relevant topics unchanged. No direct messages or posts outside GitHub; no issue, release, or package was created for promotion.
+- Measure substantive non-maintainer feedback, starter-issue claims, and first PRs, not impressions or stars alone. This is an outreach action, not evidence that someone has joined yet.
