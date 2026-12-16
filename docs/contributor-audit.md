@@ -58,3 +58,17 @@ The table below uses closing references in open PR descriptions; it does not inf
 - **overfit-audit:** merged test-only [#63](https://github.com/javadzareei/overfit-audit/pull/63) after reviewing its scope and verifying [Python 3.10/3.13 CI](https://github.com/javadzareei/overfit-audit/actions/runs/49830770129) and commit hygiene. [#56](https://github.com/javadzareei/overfit-audit/issues/56) closed. Marked [#6](https://github.com/javadzareei/overfit-audit/issues/6) as under review in #64 and updated the [demo feedback issue](https://github.com/javadzareei/overfit-audit/issues/10) so it no longer invites duplicate work.
 - **vintagelog:** checked the clean merge of [#11](https://github.com/javadzareei/vintagelog/pull/11) against then-current main locally and merged it. [Verification on the PR](https://github.com/javadzareei/vintagelog/pull/11#issuecomment-7777575125): Ruff passed, 161 Python tests and 26 Worker tests passed. Marked the [pandas recipe #7](https://github.com/javadzareei/vintagelog/issues/7) as picked up by draft #13.
 - **Next review batch:** inspected the proposed diffs and CI configuration for [overfit-audit #64](https://github.com/javadzareei/overfit-audit/pull/64), [review-ledger #28](https://github.com/javadzareei/review-ledger/pull/28), [coordledger #20](https://github.com/javadzareei/coordledger/pull/20), [drive2git #4](https://github.com/javadzareei/drive2git/pull/4) and [reprojob #21](https://github.com/javadzareei/reprojob/pull/21). This step is review only; no fork CI approvals or merges for this batch, no external promotion, and no new release.
+
+### Approved five-PR test batch
+
+2026-12-16, around 16:21 UTC. Approved and started only the five reviewed, unchanged fork revisions below on GitHub-hosted pull-request workflows with read-only access and no repository secrets. No contributor branches, merges, repository settings, or releases changed.
+
+| PR | Tested head | First observed check state |
+| --- | --- | --- |
+| [overfit-audit #64](https://github.com/javadzareei/overfit-audit/pull/64) | `97569d5` | [CI](https://github.com/javadzareei/overfit-audit/actions/runs/49831764768): in_progress; [Commit hygiene](https://github.com/javadzareei/overfit-audit/actions/runs/49831764881): success |
+| [review-ledger #28](https://github.com/javadzareei/review-ledger/pull/28) | `17cf6a4` | [Commit hygiene](https://github.com/javadzareei/review-ledger/actions/runs/49813119392): queued; [ci](https://github.com/javadzareei/review-ledger/actions/runs/49813119388): queued |
+| [coordledger #20](https://github.com/javadzareei/coordledger/pull/20) | `6a0e787` | [CI](https://github.com/javadzareei/coordledger/actions/runs/49815747517): in_progress; [Commit hygiene](https://github.com/javadzareei/coordledger/actions/runs/49815747434): success |
+| [drive2git #4](https://github.com/javadzareei/drive2git/pull/4) | `748f9b4` | [Commit hygiene](https://github.com/javadzareei/drive2git/actions/runs/49290134377): failure; [CI](https://github.com/javadzareei/drive2git/actions/runs/49290134176): in_progress |
+| [reprojob #21](https://github.com/javadzareei/reprojob/pull/21) | `e8dad6b` | [CI](https://github.com/javadzareei/reprojob/actions/runs/49813703806): in_progress; [Commit hygiene](https://github.com/javadzareei/reprojob/actions/runs/49813703792): success |
+
+For drive2git #4, Commit hygiene rejected a Copilot co-author trailer in the original contributor commit. This is a commit-message policy failure, not a functional test failure. No contributor commit was rewritten.
