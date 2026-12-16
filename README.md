@@ -7,7 +7,7 @@ I build small, well-tested open-source tools for honest research and for working
 The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/freqtrade.md#run-the-offline-demo) turns four synthetic parameter trials into a Markdown report. No Freqtrade install, keys, or market data.
 
 - **Try it:** [tell me where you got stuck](https://github.com/javadzareei/overfit-audit/issues/10). No pull request needed.
-- **Add a visual:** [plot the backtest-overfitting diagnostics](https://github.com/javadzareei/overfit-audit/issues/6).
+- **Review a visual:** [see the backtest-overfitting plot PR](https://github.com/javadzareei/overfit-audit/pull/64) already in progress.
 - **Check the maths:** [work through one tied-rank example](https://github.com/javadzareei/overfit-audit/issues/7).
 
 **Honest backtesting**
@@ -27,3 +27,5 @@ The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/f
 - [drive2git](https://github.com/javadzareei/drive2git): back up Google AI Studio chats to GitHub.
 
 All MIT licensed. Issues and pull requests welcome; each repository has good first issues.
+
+[Contributor audit and work log](docs/contributor-audit.md)
