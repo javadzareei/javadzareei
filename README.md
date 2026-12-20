@@ -31,5 +31,3 @@ The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/f
 - [drive2git](https://github.com/javadzareei/drive2git): back up Google AI Studio chats to GitHub.
 
 All MIT licensed. Issues and pull requests welcome; each repository has good first issues.
-
-[Contributor audit and work log](docs/contributor-audit.md)
