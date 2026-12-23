@@ -2,6 +2,8 @@
 
 I build small, well-tested open-source tools for honest research and for working with AI agents.
 
+**[Take the tour](TOUR.md):** what each of my seven tools is for, with a quick start you can run offline in a minute or two.
+
 **Start here: audit a Freqtrade Hyperopt run**
 
 The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/freqtrade.md#run-the-offline-demo) turns four synthetic parameter trials into a Markdown report. No Freqtrade install, keys, or market data.
