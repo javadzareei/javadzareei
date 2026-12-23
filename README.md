@@ -1,35 +1,41 @@
-### Hi, I'm Javad
+## Hi, I'm Javad
 
-I build small, well-tested open-source tools for honest research and for working with AI agents.
+I build small, tested open-source Python tools for honest backtests, reproducible research and safe work with AI agents.
+Each one answers a single question, has a quick start that runs offline in a minute or two, and is MIT licensed.
 
-**[Take the tour](TOUR.md):** what each of my seven tools is for, with a quick start you can run offline in a minute or two.
+[![dev.to](https://img.shields.io/badge/dev.to-javadzareei-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/javadzareei)
+[![Hashnode](https://img.shields.io/badge/Hashnode-javadzareei-2962FF?logo=hashnode&logoColor=white)](https://javadzareei.hashnode.dev)
+[![Medium](https://img.shields.io/badge/Medium-javadzareei4-000000?logo=medium&logoColor=white)](https://medium.com/@javadzareei4)
+[![PyPI](https://img.shields.io/badge/PyPI-javadzareei-3775A9?logo=pypi&logoColor=white)](https://pypi.org/user/javadzareei/)
 
-**Start here: audit a Freqtrade Hyperopt run**
+### Tools
 
-The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/freqtrade.md#run-the-offline-demo) turns four synthetic parameter trials into a Markdown report. No Freqtrade install, keys, or market data.
+| Tool | The question it answers | Get it |
+| --- | --- | --- |
+| [overfit-audit](https://github.com/javadzareei/overfit-audit) | How much of my best backtest is luck? Deflated Sharpe, PBO, SPA/StepM and look-ahead checks. | [![PyPI](https://img.shields.io/pypi/v/overfit-audit?label=PyPI)](https://pypi.org/project/overfit-audit/) |
+| [vintagelog](https://github.com/javadzareei/vintagelog) | What did this data say on the day I would have traded? A point-in-time store in plain Git. | [![PyPI](https://img.shields.io/pypi/v/vintagelog?label=PyPI)](https://pypi.org/project/vintagelog/) |
+| [rawseal](https://github.com/javadzareei/rawseal) | Is my recorded event stream complete and unchanged? A crash-safe, hash-chained archive. | [![PyPI](https://img.shields.io/pypi/v/rawseal?label=PyPI)](https://pypi.org/project/rawseal/) |
+| [reprojob](https://github.com/javadzareei/reprojob) | Exactly what ran, and with which inputs? A manifest for every job, with optional Kaggle offload. | [![PyPI](https://img.shields.io/pypi/v/reprojob?label=PyPI)](https://pypi.org/project/reprojob/) |
+| [review-ledger](https://github.com/javadzareei/review-ledger) | Which parts of an AI code review do I need to read? A second model checks the first. | [![PyPI](https://img.shields.io/pypi/v/review-ledger?label=PyPI)](https://pypi.org/project/review-ledger/) |
+| [coordledger](https://github.com/javadzareei/coordledger) | May this agent run this risky command now? A fail-closed gate for shared machines. | [![PyPI](https://img.shields.io/pypi/v/coordledger?label=PyPI)](https://pypi.org/project/coordledger/) |
+| [drive2git](https://github.com/javadzareei/drive2git) | Where is a copy of my Google AI Studio chats that I control? Backups to a GitHub branch. | [Apps Script](https://github.com/javadzareei/drive2git#install-in-google-apps-script-once-10-minutes) |
 
-- **Try it:** [tell me where you got stuck](https://github.com/javadzareei/overfit-audit/issues/10). No pull request needed.
-- **Try a visual:** [plot the backtest-overfitting diagnostics](https://github.com/javadzareei/overfit-audit/blob/main/docs/pbo.md#plot-the-rank-logits) using the synthetic example.
-- **Check the maths:** [work through one tied-rank example](https://github.com/javadzareei/overfit-audit/issues/7).
+**[Take the tour](TOUR.md)** to see what each tool is for, with a quick start that uses made-up data and needs no account or API key.
 
-**Try a data integrity check with rawseal**
+### Try one in a minute
 
-[Can you spot the quiet day?](https://github.com/javadzareei/rawseal/discussions/39) Run a synthetic sensor demo or choose one small docs or Python task. A comment about what worked is useful even if you don't open a pull request.
+```bash
+pip install overfit-audit
+overfit-audit example trials.csv   # made-up returns of 40 rules without any skill
+overfit-audit audit trials.csv     # RESULT: this could be luck.
+```
 
-**Honest backtesting**
+### Get involved
 
-- [overfit-audit](https://github.com/javadzareei/overfit-audit): how much of your best backtest is luck? Deflated Sharpe, PBO, Reality Check, SPA, look-ahead checks.
-- [vintagelog](https://github.com/javadzareei/vintagelog): point-in-time store for external data, so a backtest never sees a value before it was published.
-- [rawseal](https://github.com/javadzareei/rawseal): crash-safe, verifiable archive for raw event streams.
+- **Tried a tool?** [Tell me where you got stuck](https://github.com/javadzareei/overfit-audit/issues/10). No pull request needed.
+- **Use Freqtrade?** The [offline demo](https://github.com/javadzareei/overfit-audit/blob/main/docs/freqtrade.md#run-the-offline-demo) audits a Hyperopt run without an install, keys or market data.
+- **Like a puzzle?** [Can you spot the quiet day](https://github.com/javadzareei/rawseal/discussions/39) in a synthetic sensor feed?
+- **Into the maths?** [Work through one tied-rank example](https://github.com/javadzareei/overfit-audit/issues/7) for overfit-audit.
+- **Want to contribute?** Every repository has good first issues that fit in one pull request.
 
-**Working with AI agents**
-
-- [review-ledger](https://github.com/javadzareei/review-ledger): two LLMs review your code and one checks the other; you read only the disagreements and open questions.
-- [coordledger](https://github.com/javadzareei/coordledger): a fail-closed "may I run this?" gate for agents sharing one machine.
-
-**Reproducibility and backups**
-
-- [reprojob](https://github.com/javadzareei/reprojob): run a job, get a manifest that proves what ran; optional Kaggle offload.
-- [drive2git](https://github.com/javadzareei/drive2git): back up Google AI Studio chats to GitHub.
-
-All MIT licensed. Issues and pull requests welcome; each repository has good first issues.
+<sub>All seven tools are MIT licensed and tested in CI. Parts of them were written with AI coding assistants; each README says how.</sub>
