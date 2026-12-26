@@ -6,7 +6,7 @@ Each one answers a single question, has a quick start that runs offline in a min
 [![dev.to](https://img.shields.io/badge/dev.to-javadzareei-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/javadzareei)
 [![Hashnode](https://img.shields.io/badge/Hashnode-javadzareei-2962FF?logo=hashnode&logoColor=white)](https://javadzareei.hashnode.dev)
 [![Medium](https://img.shields.io/badge/Medium-javadzareei4-000000?logo=medium&logoColor=white)](https://medium.com/@javadzareei4)
-[![PyPI](https://img.shields.io/badge/PyPI-javadzareei-3775A9?logo=pypi&logoColor=white)](https://pypi.org/user/javadzareei/)
+
 
 ### Tools
 
